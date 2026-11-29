@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "FastSL-py"
+type: software
+abstract: "Python (COBRApy) implementation of Fast-SL for identifying synthetic lethal gene and reaction sets in genome-scale metabolic models."
+authors:
+  - given-names: "Aditya"
+    family-names: "Pratapa"
+  - given-names: "Shankar"
+    family-names: "Balachandran"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/FastSL-py"
+license: GPL-3.0
+url: "https://ramanlab.github.io/software/fastsl/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Fast-SL: An efficient algorithm to identify synthetic lethal sets in metabolic networks"
+  authors:
+    - given-names: "Aditya"
+      family-names: "Pratapa"
+    - given-names: "Shankar"
+      family-names: "Balachandran"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Bioinformatics"
+  year: 2015
+  volume: "31"
+  start: "3299"
+  end: "3305"
+  doi: "10.1093/bioinformatics/btv352"
+
